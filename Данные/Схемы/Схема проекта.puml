@@ -1,0 +1,47 @@
+@startuml
+top to bottom direction
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundcorner 12
+skinparam defaultFontName Segoe UI
+skinparam defaultFontSize 16
+skinparam ArrowColor #2857AD
+skinparam packageBorderColor #2857AD
+skinparam packageBackgroundColor #F1F7FB
+skinparam packageFontColor #2857AD
+skinparam packageFontSize 19
+skinparam componentBorderColor #4BC4D7
+skinparam ComponentBackgroundColor white
+skinparam componentFontColor #19345F
+skinparam componentFontSize 15
+
+actor "Пользователь" as User
+
+package "Интерфейс" as UI {
+  [<b>Главная</b>\nкарта и сведения о городах] as Home
+  [<b>Подбор города</b>\nсоискатель, работодатель] as Pick
+  [<b>Сравнение</b>\n2–3 города] as Compare
+  Home -[hidden]down-> Pick
+  Pick -[hidden]down-> Compare
+}
+
+package "Анализ данных" as Analysis {
+  [<b>Показатели</b>\nзарплата, спрос, конкуренция] as Metrics
+  [<b>Рейтинг и вывод</b>\nпо условиям пользователя] as Rank
+  [<b>Отчёт</b>\nграфики и PDF] as Report
+  Metrics -[hidden]down-> Rank
+  Rank -[hidden]down-> Report
+}
+
+package "Данные" as Data {
+  [<b>Импорт CSV</b>\nвакансии hh.ru] as Import
+  [<b>База SQLite</b>\nвакансии, города, профессии] as DB
+  Import -[hidden]down-> DB
+}
+
+User -right-> Pick : запрос
+Pick -[norank,dashed]left-> User : графики, отчёты
+Pick -right-> Rank : условия
+Rank -[norank,dashed]left-> Pick : результаты
+Rank <-left- DB : вакансии
+@enduml

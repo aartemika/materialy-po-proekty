@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1359" height="409" viewBox="0 0 1359 409" role="img" aria-labelledby="title desc">
+  <title id="title">Схема экономико-кадрового индикатора</title>
+  <desc id="desc">Пользователь взаимодействует с интерфейсом, интерфейс получает результаты анализа, анализ использует данные из CSV и базы SQLite.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#2857ad" stroke-width="1.5"/>
+    </marker>
+    <style>
+      text{font-family:"Segoe UI",Arial,sans-serif;fill:#1c3155}
+      .heading{font-size:17px;font-weight:700;letter-spacing:2px;fill:#2857ad}
+      .label{font-size:14px;font-weight:700;letter-spacing:1.2px;fill:#2857ad}
+      .body{font-size:14px;letter-spacing:1px}
+      .hint{font-size:11px;fill:#647483}
+      .group{fill:#f1f7fb;stroke:#2857ad;stroke-width:2}
+      .card{fill:#fff;stroke:#4bc4d7;stroke-width:1.8}
+      .flow{fill:none;stroke:#2857ad;stroke-width:2;marker-end:url(#arrow)}
+      .return{fill:none;stroke:#2857ad;stroke-width:2;stroke-dasharray:7 5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+
+  <rect width="1359" height="409" fill="#fff"/>
+  <path d="M93 84 Q260 -150 560 83 M274 84 Q440 -88 700 83 M646 363 Q845 480 1060 363" fill="none" stroke="#dcebf3" stroke-width="27" opacity=".75"/>
+  <path d="M286 83 Q488 -75 810 83 M303 83 Q514 -62 840 83 M320 83 Q537 -50 870 83 M337 83 Q560 -39 900 83 M354 83 Q583 -26 930 83 M371 83 Q606 -14 960 83 M388 83 Q629 -2 990 83 M405 83 Q652 10 1020 83" fill="none" stroke="#d8ece5" stroke-width="2" opacity=".8"/>
+  <path d="M12 366 Q140 282 302 365 M30 379 Q165 295 335 379 M48 392 Q190 308 368 392 M1000 406 Q1130 290 1334 405 M1030 406 Q1154 304 1350 406 M1060 406 Q1178 318 1359 406" fill="none" stroke="#ddeaf5" stroke-width="2" opacity=".9"/>
+
+  <!-- Пользователь и связи -->
+  <circle cx="80" cy="201" r="8" fill="#4bc4d7" stroke="#2857ad" stroke-width=".5"/>
+  <path d="M80 209 V235 M68 218 H92 M80 235 L67 249 M80 235 L93 249" fill="none" stroke="#7fa5d7" stroke-width="1.2"/>
+  <text class="body" x="27" y="264">Пользователь</text>
+  <path class="flow" d="M100 216 H279"/>
+  <path class="return" d="M279 241 H100"/>
+  <text class="hint" x="171" y="209">запрос</text>
+  <text class="hint" x="148" y="258">графики, отчёты</text>
+
+  <!-- Интерфейс -->
+  <rect class="group" x="280" y="128" width="262" height="227" rx="10"/>
+  <path d="M280 129 V111 Q280 102 289 102 H390 Q400 102 405 112 L413 129 Z" fill="#f1f7fb" stroke="#2857ad" stroke-width="2"/>
+  <text class="heading" x="285" y="121">Интерфейс</text>
+  <rect class="card" x="295" y="141" width="232" height="52" rx="10"/>
+  <text class="label" x="305" y="163">Главная</text><text class="body" x="305" y="181">карта и сведения о городах</text>
+  <rect class="card" x="301" y="214" width="221" height="52" rx="10"/>
+  <text class="label" x="311" y="237">Подбор города</text><text class="body" x="311" y="255">соискатель, работодатель</text>
+  <rect class="card" x="357" y="288" width="108" height="52" rx="10"/>
+  <text class="label" x="367" y="311">Сравнение</text><text class="body" x="367" y="329">2–3 города</text>
+
+  <!-- Анализ данных -->
+  <rect class="group" x="659" y="128" width="280" height="227" rx="10"/>
+  <path d="M659 129 V111 Q659 102 668 102 H814 Q824 102 830 112 L838 129 Z" fill="#f1f7fb" stroke="#2857ad" stroke-width="2"/>
+  <text class="heading" x="664" y="121">Анализ данных</text>
+  <rect class="card" x="675" y="141" width="249" height="52" rx="10"/>
+  <text class="label" x="685" y="163">Показатели</text><text class="body" x="685" y="181">зарплата, спрос, конкуренция</text>
+  <rect class="card" x="690" y="214" width="220" height="52" rx="10"/>
+  <text class="label" x="700" y="237">Рейтинг и вывод</text><text class="body" x="700" y="255">по условиям пользователя</text>
+  <rect class="card" x="734" y="288" width="130" height="52" rx="10"/>
+  <text class="label" x="744" y="311">Отчёт</text><text class="body" x="744" y="329">графики и PDF</text>
+  <path class="flow" d="M542 216 H658"/>
+  <path class="return" d="M658 241 H542"/>
+  <text class="hint" x="579" y="209">условия</text>
+  <text class="hint" x="577" y="258">результаты</text>
+
+  <!-- Данные -->
+  <rect class="group" x="1056" y="166" width="274" height="153" rx="10"/>
+  <path d="M1056 167 V148 Q1056 139 1065 139 H1130 Q1140 139 1145 149 L1153 167 Z" fill="#f1f7fb" stroke="#2857ad" stroke-width="2"/>
+  <text class="heading" x="1061" y="158">Данные</text>
+  <rect class="card" x="1127" y="177" width="132" height="53" rx="10"/>
+  <text class="label" x="1137" y="200">Импорт CSV</text><text class="body" x="1137" y="218">вакансии hh.ru</text>
+  <rect class="card" x="1071" y="251" width="244" height="52" rx="10"/>
+  <text class="label" x="1081" y="274">База SQLite</text><text class="body" x="1081" y="292">вакансии, города, профессии</text>
+  <path class="flow" d="M1056 228 H940"/>
+  <text class="hint" x="973" y="220">вакансии</text>
+</svg>
